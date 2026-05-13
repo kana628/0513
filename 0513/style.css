@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+section{
+    width: 100vw;
+    height: 100vh;
+}
+
+#box1{
+    background-color: rgb(200, 255, 255);
+}
+
+#box2{
+    background-color: rgb(162, 255, 224);
+}
+
+#box3{
+    background-color: antiquewhite;
+}
+@media (min-width: 600px){
+    #box1{
+        width: 50%;
+    }
+    #box2{
+        width: 50%;
+    }
+    .container{
+        display: flex;
+    }
+}
